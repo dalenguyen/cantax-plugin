@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "can-tax",
+  "displayName": "Can Tax",
+  "version": "0.1.0",
+  "description": "Track Canadian taxes — income, expenses, RRSP, rentals",
+  "author": {
+    "name": "Dale Nguyen",
+    "email": "dale@dalenguyen.me",
+    "url": "https://cantax.fyi"
+  },
+  "homepage": "https://cantax.fyi/docs",
+  "repository": "https://github.com/dalenguyen/cantax-plugin",
+  "license": "MIT",
+  "keywords": ["tax", "canada", "accounting", "finance", "bookkeeping"]
+}
