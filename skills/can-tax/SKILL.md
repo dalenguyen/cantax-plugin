@@ -20,8 +20,8 @@ If the year the user wants doesn't exist yet, ask before calling
 ## Categories are user-defined
 
 Expense and income categories are per-account, not a fixed enum. Before writing
-anything with a `category`, call `list_categories(kind="EXPENSE")` or
-`kind="INCOME"`. Unknown values are **rejected** by the server, so guessing costs
+anything with a `category`, call `list_categories(kind="EXPENSE")`,
+`kind="INCOME"`, or `kind="RENTAL"` for rental property expenses. Unknown values are **rejected** by the server, so guessing costs
 a round trip.
 
 If the user names a category that doesn't exist, offer `create_category` rather
