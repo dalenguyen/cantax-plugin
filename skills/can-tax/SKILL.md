@@ -59,6 +59,23 @@ Rental income and expenses hang off a property, so they need both
 ID first. Deleting a property deletes its income and expense subcollections
 with it.
 
+## Receipts
+
+When a receipt file is available, upload it and link it to the entry in the
+same step — don't ask first. `create_receipt_upload` returns a curl command;
+run it so the bytes never enter the context, then call `link_receipt` (pass
+`property_id` for a rental expense).
+
+Give the upload a descriptive `file_name`, never the camera or download name
+(`IMG_0339.HEIC`, `scan.pdf`). Use
+`YYYY-MM-DD_vendor_item[_property]_amount.ext`, lowercase and hyphenated — for
+example `2026-12-31_canadian-tire_faucet-cover_261-parkway_5.64.heic`. The
+name is what the user sees when they scan a year's receipts.
+
+There is no rename tool. To fix a name, upload again under the new name, link
+the new receipt, then `delete_receipt` the old one. Deleting a receipt does not
+touch the entry it was linked to.
+
 ## Reporting
 
 `get_tax_summary` returns income, expenses, rental, investments, and an
